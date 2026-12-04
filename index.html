@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow - Task Manager</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <h1>TaskFlow</h1>
+            <p>Organize your day, one task at a time.</p>
+        </header>
+
+        <!-- Task Input -->
+        <section class="task-input-section">
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What needs to be done?"
+                    autocomplete="off"
+                >
+
+                <button type="submit" class="add-btn">
+                    + Add Task
+                </button>
+            </form>
+        </section>
+
+        <!-- Statistics -->
+        <section class="statistics">
+
+            <div class="stat-card">
+                <span>Total Tasks</span>
+                <h2 id="totalTasks">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Completed</span>
+                <h2 id="completedTasks">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Pending</span>
+                <h2 id="pendingTasks">0</h2>
+            </div>
+
+        </section>
+
+        <!-- Task List -->
+        <section class="tasks-section">
+
+            <div class="section-heading">
+                <h2>My Tasks</h2>
+            </div>
+
+            <!-- Filters -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-filter="completed">
+                    Completed
+                </button>
+
+                <button class="filter-btn" data-filter="pending">
+                    Pending
+                </button>
+            </div>
+
+            <!-- Tasks -->
+            <ul id="taskList" class="task-list"></ul>
+
+            <p id="emptyMessage" class="empty-message">
+                No tasks yet. Add your first task!
+            </p>
+
+        </section>
+
+        <!-- Daily Quote -->
+        <section class="quote-section">
+
+            <h2>Daily Motivation</h2>
+
+            <blockquote id="quoteText">
+                Loading quote...
+            </blockquote>
+
+            <p id="quoteAuthor"></p>
+
+            <button id="refreshQuote" class="quote-btn">
+                New Quote
+            </button>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="js/main.js"></script>
+
+</body>
+</html>
